@@ -5,8 +5,8 @@
   font-family: Arial, Helvetica, sans-serif;
 }
 body {
-  background-color: rgba(17, 21, 19, 0.667);
-  color: #acaaaa;
+  background-color: #111827;
+  color: #f9fafb;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -16,7 +16,7 @@ header {
   top: 0px;
   display: flex;
   justify-content: space-between;
-  background-color: rgba(23, 21, 21, 0.734);
+  background-color: #1f2937;
   color: whitesmoke;
   padding: 20px;
   margin-bottom: 10px;
@@ -38,18 +38,19 @@ nav ul li {
 nav ul li a {
   text-decoration: none;
   color: whitesmoke;
+  font-weight: 600;
   transition: 0.3s;
 }
 nav ul li a:hover {
-  color: rgb(64, 38, 88);
+  color: #38bdf8;
 }
 main {
   flex: 1;
 }
 h2 {
-  margin-bottom: 30px;
+  margin-bottom: 20px;
   font-size: 30px;
-  color: whitesmoke;
+  color: #38bdf8;
 }
 section {
   scroll-margin-top: 100px;
@@ -57,12 +58,17 @@ section {
 #home {
   display: flex;
   justify-content: space-between;
-  background-color: rgba(36, 36, 36, 0.497);
+  background-color: #1f2937;
   align-items: center;
   border-radius: 15px;
-  box-shadow: 0 0 10px rgb(153, 241, 153);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
   transition: 0.3s;
   padding: 10px;
+}
+#home h1 {
+  font-size: 40px;
+  color: #f9fafb;
+  margin-bottom: 15px;
 }
 #home:hover {
   transform: translateY(-5px);
@@ -72,16 +78,20 @@ section {
   border-radius: 50%;
   width: 200px;
   height: 200px;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.4);
 }
 #home p {
   font-size: x-large;
+  color: #38bdf8;
+  font-weight: 600;
 }
 #about {
   padding: 30px;
-  background-color: rgba(36, 36, 36, 0.497);
+  background-color: #1f2937;
   border-radius: 15px;
-  margin: 15px 5px;
-  box-shadow: 0 0 10px rgb(153, 241, 153);
+  margin: 20px 10px;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
   transition: 0.3s;
 }
 #about:hover {
@@ -89,14 +99,15 @@ section {
 }
 #about p {
   font-size: 20px;
-  margin: 10px;
+  margin: 15px 0;
+  line-height: 1.6;
 }
 #skills {
   padding: 30px;
-  background-color: rgba(36, 36, 36, 0.497);
+  background-color: #1f2937;
   border-radius: 15px;
-  margin: 15px 5px;
-  box-shadow: 0 0 10px rgb(153, 241, 153);
+  margin: 20px 10px;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
   transition: 0.3s;
 }
 #skills:hover {
@@ -110,22 +121,22 @@ section {
 #skills ul li {
   padding: 15px;
   width: 100px;
-  background-color: #333;
+  background-color: #374151;
   border-radius: 10px;
   text-align: center;
   transition: 0.3s;
 }
 #skills ul li:hover {
   transform: translateY(-5px);
-  background-color: rgb(72, 72, 237);
+  background-color: #0ea5e9;
   cursor: pointer;
 }
 #projects {
   padding: 30px;
-  margin: 15px 5px;
+  margin: 20px 10px;
   border-radius: 15px;
-  box-shadow: 0 0 10px rgb(153, 241, 153);
-  background-color: rgba(36, 36, 36, 0.497);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+  background-color: #1f2937;
   transition: 0.3s;
 }
 #projects:hover {
@@ -134,21 +145,27 @@ section {
 #projects ul {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 15px;
 }
 #projects ul li {
   padding: 15px;
   width: 100%;
-  background-color: #333;
-  box-shadow: 0 0 10px whitesmoke;
+  background-color: #374151;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
   border-radius: 10px;
   text-align: center;
-  transition: 0.3s;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 #projects ul li:hover {
   transform: translateY(-5px) scale(1.05);
-  background-color: rgb(72, 72, 237);
+  background-color: #0ea5e9;
+  color: #111827;
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
   cursor: pointer;
 }
 #projects ul li span {
@@ -161,31 +178,38 @@ section {
   font-size: 24px;
   color: whitesmoke;
 }
+#projects ul li:hover h3 {
+  color: #111827;
+}
 #projects ul li p {
   font-size: 16px;
   margin-bottom: 15px;
+  line-height: 1.6;
 }
 #projects ul li a {
   display: inline-block;
   text-decoration: none;
-  background-color: rgb(182, 186, 186);
-  color: white;
+  background-color: #38bdf8;
+  color: #111827;
   padding: 10px;
   border-radius: 15px;
-  transition: 0.3s;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
   border: 2px solid transparent;
 }
 #projects ul li a:hover {
   cursor: pointer;
   transform: translateY(-5px) scale(1.05);
+  background-color: #0ea5e9;
   border: 2px solid whitesmoke;
 }
 #contact {
   padding: 30px;
-  margin: 15px 5px;
+  margin: 20px 10px;
   border-radius: 15px;
-  box-shadow: 0 0 10px rgb(153, 241, 153);
-  background-color: rgba(36, 36, 36, 0.497);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+  background-color: #1f2937;
   transition: 0.3s;
 }
 #contact:hover {
@@ -193,22 +217,25 @@ section {
 }
 #contact p a {
   text-decoration: none;
-  color: #acaaaa;
+  color: #f9fafb;
   transition: 0.3s;
   display: inline-block;
+}
+#contact p {
+  margin-bottom: 15px;
 }
 #contact p span {
   margin-right: 8px;
 }
 #contact p a:hover {
   transform: translateY(-5px);
-  color: rgb(72, 72, 254);
+  color: #38bdf8;
 }
 #footer {
-  background-color: rgba(23, 21, 21, 0.734);
+  background-color: #1f2937;
+  color: #f9fafb;
   padding: 15px;
   text-align: center;
-  color: #ffffffc0;
 }
 @media (max-width: 768px) {
   header {
@@ -229,9 +256,6 @@ section {
   }
   nav ul {
     flex-wrap: wrap;
-  }
-  #projects ul {
-    grid-template-columns: repeat(1, 1fr);
   }
   #skills ul {
     flex-wrap: wrap;
